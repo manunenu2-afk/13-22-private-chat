@@ -1,0 +1,11 @@
+
+{
+  "name": "13 22 Private Chat",
+  "short_name": "13 22",
+  "description": "13 22 is a private messaging app for secure one-to-one conversations.",
+  "start_url": "/13-22-private-chat/",
+  "scope": "/13-22-private-chat/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#6c35ff"
+}
